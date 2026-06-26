@@ -1,0 +1,180 @@
+.goalsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-section);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.pageTitle {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--on-surface);
+}
+
+.pageSubtitle {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin-top: 8px;
+}
+
+.primaryBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--primary);
+  color: var(--on-primary);
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.primaryBtn:hover {
+  background: var(--tertiary);
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-container);
+}
+
+@media (min-width: 768px) {
+  .gridContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Goal Card */
+.goalCard {
+  padding: 24px;
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.goalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.goalTitleArea {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconWrapper {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  padding: 10px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.goalName {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+.goalDeadline {
+  font-size: 12px;
+  color: var(--on-surface-variant);
+  margin-top: 4px;
+}
+
+.goalActions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionIconBtn {
+  color: var(--outline);
+  padding: 6px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+}
+
+.actionIconBtn:hover {
+  color: var(--primary);
+  background: var(--surface-container-highest);
+}
+
+.goalAmounts {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.currentAmount {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.targetAmount {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+}
+
+.progressBarWrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progressBarBackground {
+  flex-grow: 1;
+  height: 8px;
+  background: var(--surface-container-highest);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--secondary) 0%, var(--primary) 100%);
+  border-radius: var(--radius-full);
+  transition: width 0.5s ease-in-out;
+}
+
+.progressText {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+  min-width: 36px;
+  text-align: right;
+}
+
+.aiSuggestion {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: var(--surface-container-lowest);
+  border: 1px solid var(--ai-purple);
+  border-radius: var(--radius-md);
+  margin-top: 4px;
+}
+
+.aiIcon {
+  color: var(--ai-purple);
+  flex-shrink: 0;
+}
+
+.aiSuggestion p {
+  font-size: 14px;
+  color: var(--on-surface);
+  line-height: 1.5;
+}

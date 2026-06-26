@@ -1,0 +1,159 @@
+.sandboxContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-section);
+  height: calc(100vh - 120px); /* Fill available space minus header/padding */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.pageTitle {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--on-surface);
+}
+
+.pageSubtitle {
+  font-size: 14px;
+  color: var(--on-surface-variant);
+  margin-top: 8px;
+}
+
+.chatContainer {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+}
+
+.chatWindow {
+  flex-grow: 1;
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.messageWrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  max-width: 80%;
+}
+
+.messageWrapper.user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.messageWrapper.ai {
+  align-self: flex-start;
+}
+
+.messageWrapper.attacker {
+  align-self: flex-start;
+  max-width: 90%;
+}
+
+.avatarWrapper {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: var(--on-primary);
+  flex-shrink: 0;
+}
+
+.attackerAvatar {
+  background: var(--error);
+  color: var(--on-error);
+}
+
+.userAvatar {
+  background: var(--secondary-container);
+  color: var(--on-secondary-container);
+}
+
+.messageBubble {
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  line-height: 1.5;
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  border-bottom-left-radius: 4px;
+}
+
+.user .messageBubble {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  border-bottom-left-radius: var(--radius-lg);
+  border-bottom-right-radius: 4px;
+}
+
+.threatBubble {
+  background: var(--error-container);
+  color: var(--on-error-container);
+  border: 1px solid var(--error);
+  font-family: monospace;
+  font-size: 13px;
+}
+
+.inputArea {
+  display: flex;
+  gap: 12px;
+  padding: 16px 24px;
+  background: var(--surface-container-low);
+  border-top: 1px solid var(--outline-variant);
+}
+
+.chatInput {
+  flex-grow: 1;
+  background: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-full);
+  padding: 0 20px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+  color: var(--on-surface);
+}
+
+.chatInput:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-fixed);
+}
+
+.sendBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: var(--primary);
+  color: var(--on-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.sendBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sendBtn:hover:not(:disabled) {
+  background: var(--tertiary);
+  transform: scale(1.05);
+}

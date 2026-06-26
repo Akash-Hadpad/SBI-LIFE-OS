@@ -1,0 +1,246 @@
+.alertBanner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--error-container);
+  border: 1px solid var(--error);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 16px;
+}
+
+.alertBanner:hover {
+  background: #fcdbd8; /* slightly darker error container */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(186, 26, 26, 0.15);
+}
+
+.alertIconWrapper {
+  background: var(--error);
+  color: var(--on-error);
+  padding: 12px;
+  border-radius: var(--radius-full);
+}
+
+.alertContent {
+  flex-grow: 1;
+}
+
+.alertTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--on-error-container);
+  margin-bottom: 4px;
+}
+
+.alertDesc {
+  font-size: 14px;
+  color: var(--on-error-container);
+  opacity: 0.9;
+}
+
+.alertArrow {
+  color: var(--error);
+}
+
+/* Fraud Detail Page */
+.fraudContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-section);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.backNav {
+  margin-bottom: -16px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--on-surface-variant);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.backLink:hover {
+  color: var(--primary);
+}
+
+.header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.headerIconWrapper {
+  background: var(--error-container);
+  color: var(--error);
+  padding: 20px;
+  border-radius: var(--radius-full);
+}
+
+.pageTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--on-surface);
+  letter-spacing: -0.01em;
+}
+
+.pageSubtitle {
+  font-size: 16px;
+  color: var(--on-surface-variant);
+  max-width: 500px;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-container);
+}
+
+@media (min-width: 768px) {
+  .contentGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.detailCard {
+  padding: 32px;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--error-container);
+}
+
+.detailCard h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin-bottom: 24px;
+}
+
+.amount {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--error);
+  letter-spacing: -0.02em;
+}
+
+.merchant {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--on-surface);
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.metadataList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 1px solid var(--outline-variant);
+  padding-top: 24px;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--on-surface-variant);
+}
+
+.highlightWarning {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.actionCard {
+  padding: 32px;
+  background: var(--surface-container-lowest);
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.actionCard h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+.actionCard p {
+  font-size: 16px;
+  color: var(--on-surface-variant);
+  margin-bottom: 16px;
+}
+
+.actionButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: auto;
+}
+
+.safeBtn, .blockBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.safeBtn {
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  border: 1px solid var(--outline-variant);
+}
+
+.safeBtn:hover {
+  background: var(--surface-container);
+}
+
+.blockBtn {
+  background: var(--error);
+  color: var(--on-error);
+}
+
+.blockBtn:hover {
+  background: #a31414;
+}
+
+.resolutionCard {
+  text-align: center;
+  padding: 64px 32px;
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.successIcon {
+  color: var(--success-trend);
+  margin-bottom: 8px;
+}
+
+.resolutionCard h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+.resolutionCard p {
+  color: var(--on-surface-variant);
+}
